@@ -1,4 +1,4 @@
-# Nimlock: Nimiq Pay mini app
+# Condify: Nimiq Pay mini app
 
 React + Vite + Tailwind v4 + shadcn/ui + lucide-react. Runs **inside Nimiq Pay** (Mini Apps).
 
